@@ -1,0 +1,89 @@
+/* App center */
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+  font-family: Arial, sans-serif;
+}
+
+/* Board */
+.board-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  padding: 20px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+
+  align-items: center;
+}
+
+/* Rows */
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.square {
+  flex: 0 0 100px;   /* prevents shrinking */
+  height: 100px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+
+  cursor: pointer;
+  user-select: none;
+
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Hover effect */
+.square:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Player text */
+h5 {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Restart button */
+button {
+  margin-top: 10px;
+  padding: 10px 16px;
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background: #4cafef;
+  color: white;
+  font-weight: bold;
+
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2f9ce0;
+  transform: scale(1.05);
+}
